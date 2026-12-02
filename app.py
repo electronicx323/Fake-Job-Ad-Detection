@@ -79,7 +79,7 @@ with evaluation:
     results = pd.read_csv(ROOT / "results" / "model_comparison.csv", index_col=0)
     display_results = results[["Logistic Regression", "MLP"]] * 100
     st.dataframe(display_results.style.format("{:.2f}%"), use_container_width=True)
-    st.bar_chart(display_results.loc[["Precision", "Recall", "F1-score", "Average Precision"]], y_label="Score (%)")
+    st.bar_chart(display_results.loc[["Precision", "Recall", "F1-score", "Average Precision"]], y_label="Score (%)", stack=False)
     counts = pd.read_csv(ROOT / "results" / "detection_summary.csv", index_col=0)
     st.dataframe(counts, use_container_width=True)
     st.write("The MLP reduced false alarms from 34 to 16 and improved fraud-class F1-score, but missed 45 of 100 fraudulent advertisements at its selected threshold. It is not a substitute for manual review.")
