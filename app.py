@@ -7,7 +7,7 @@ from inference import JobGuard
 
 ROOT = Path(__file__).resolve().parent
 
-st.set_page_config(page_title="JobGuard AI", page_icon="🛡️", layout="centered")
+st.set_page_config(page_title="Fake Job Advertisement Detection", page_icon="🛡️", layout="centered")
 
 
 @st.cache_resource
