@@ -1,0 +1,6 @@
+Case,job_id,Actual,MLP prediction,MLP score,Baseline prediction,Baseline score,Error type,Explanation
+1,9139,1,0,2.6329051e-05,0,0.0278697458242613,False negative,Professional technical terminology and detailed engineering responsibilities resemble legitimate recruitment advertisements. Text alone cannot verify employer authenticity.
+2,2891,1,0,0.055646062,0,0.2565872620680008,False negative,"Formal corporate language, realistic responsibilities and specific qualifications make this fraudulent advertisement difficult to distinguish from legitimate recruitment."
+3,17512,1,0,0.9391421,1,0.6932165331168694,False negative,"The model assigned a high fraud score, but the score remained below the optimized classification threshold. This demonstrates the precision-recall trade-off."
+4,160,0,1,0.974856,1,0.6755483090583527,False positive,"Generic recruitment language and multiple temporary positions may resemble patterns associated with fraudulent advertisements, despite realistic wages and responsibilities."
+5,6311,0,1,0.99843043,1,0.8633548471374005,False positive,"Entry-level, part-time and rapidly growing company terminology may overlap with fraudulent recruitment patterns, despite legitimate accounting responsibilities."

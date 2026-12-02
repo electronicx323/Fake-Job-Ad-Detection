@@ -1,0 +1,5 @@
+,Logistic Regression,MLP
+Legitimate ads correctly classified,2204,2222
+Legitimate ads incorrectly flagged,34,16
+Fraudulent ads missed,42,45
+Fraudulent ads detected,58,55

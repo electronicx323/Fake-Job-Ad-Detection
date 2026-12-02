@@ -1,0 +1,4 @@
+,Total advertisements,Legitimate,Fraudulent,Fraud percentage
+Training,10908,10441,467,4.28
+Validation,2338,2238,100,4.28
+Testing,2338,2238,100,4.28

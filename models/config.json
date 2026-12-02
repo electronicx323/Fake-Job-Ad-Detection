@@ -1,0 +1,29 @@
+{
+    "project_name": "JobGuard AI",
+    "input_features": 10000,
+    "hidden_layers": [
+        128,
+        32
+    ],
+    "dropout": [
+        0.3,
+        0.2
+    ],
+    "baseline_threshold": 0.6666627064857613,
+    "mlp_threshold": 0.9658780097961426,
+    "best_epoch": 11,
+    "random_seed": 42,
+    "original_dataset_size": 17880,
+    "cleaned_dataset_size": 15584,
+    "training_size": 10908,
+    "validation_size": 2338,
+    "test_size": 2338,
+    "versions": {
+        "scikit-learn": "1.6.1",
+        "torch": "2.14.1+cpu",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scipy": "1.16.3",
+        "joblib": "1.6.0"
+    }
+}
