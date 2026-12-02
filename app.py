@@ -15,7 +15,7 @@ def load_models():
     return JobGuard()
 
 
-st.title("JobGuard AI")
+st.title("Fake Job Advertisement Detection")
 st.markdown("**Fraudulent job advertisement screening**")
 st.caption("University machine learning project · TF-IDF · Logistic regression · MLP")
 
