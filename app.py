@@ -16,7 +16,7 @@ def load_models():
 
 
 st.title("Fake Job Advertisement Detection")
-st.markdown("**Fraudulent job advertisement screening**")
+st.markdown("**Machine Learning-Based Fraud Screening**")
 st.caption("University machine learning project · TF-IDF · Logistic regression · MLP")
 
 model = load_models()
