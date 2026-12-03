@@ -92,7 +92,7 @@ with screen:
     with st.form("screening_form"):
         title = st.text_input("Job title", placeholder="e.g. Marketing Assistant", max_chars=500, key="job_title")
         description = st.text_area("Job description", placeholder="Paste the advertisement here...", height=240, max_chars=50000, key="job_description")
-                st.caption("Maximum 50,000 characters.")
+        st.caption("Maximum 50,000 characters.")
         analyze_column, clear_column = st.columns([3, 1])
         with analyze_column:
             submitted = st.form_submit_button("Analyze advertisement", type="primary", use_container_width=True)
