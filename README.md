@@ -15,7 +15,7 @@ For Streamlit Community Cloud, upload these files to a GitHub repository, select
 
 ## Dataset and methodology
 
-Dataset: Employment Scam Aegean Dataset (EMSCAD), [Kaggle copy](https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction). 17,880 original ads; 15,584 after normalized title-description deduplication. Stratified training/validation/test sizes: 10,908 / 2,338 / 2,338. Only title and description are model inputs. The vocabulary and IDF weights were fitted on training data alone. Both models use class weighting. Logistic regression is the baseline; the MLP has 10,000 inputs, hidden layers of 128 and 32 neurons, ReLU and dropout during training. It uses Adam and weighted binary cross-entropy, with best validation AP at epoch 11. Classification thresholds were selected by validation F1, then frozen for testing.
+Dataset: Employment Scam Aegean Dataset (EMSCAD), [Kaggle copy](https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction). 17,880 original ads; 15,584 after normalized title-description deduplication. Stratified training/validation/test sizes: 10,908 / 2,338 / 2,338. Only title and description are model inputs. The vocabulary and IDF weights were fitted on training data alone. Both models use class weighting. Logistic regression is the baseline, the MLP has 10,000 inputs, hidden layers of 128 and 32 neurons, ReLU and dropout during training. It uses Adam and weighted binary cross-entropy, with best validation AP at epoch 11. Classification thresholds were selected by validation F1, then frozen for testing.
 
 ## Results
 
