@@ -11,8 +11,19 @@ ROOT = Path(__file__).resolve().parent
 st.set_page_config(page_title="Fake Job Advertisement Detection", page_icon="🛡️", layout="centered")
 st.markdown("""
 <style>
+    [data-testid="stTextArea"] {
+        height: auto !important;
+    }
+    [data-testid="stTextArea"] [data-testid="stTextAreaRootElement"] {
+        flex-shrink: 0 !important;
+    }
     [data-testid="stTextArea"] [data-testid="InputInstructions"] {
-        display: none !important;
+        position: static !important;
+        margin-top: 6px !important;
+        padding-right: 4px !important;
+        text-align: right !important;
+        flex-shrink: 0 !important;
+        white-space: normal !important;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -92,7 +103,6 @@ with screen:
     with st.form("screening_form"):
         title = st.text_input("Job title", placeholder="e.g. Marketing Assistant", max_chars=500, key="job_title")
         description = st.text_area("Job description", placeholder="Paste the advertisement here...", height=240, max_chars=50000, key="job_description")
-        st.caption("Maximum 50,000 characters.")
         analyze_column, clear_column = st.columns([3, 1])
         with analyze_column:
             submitted = st.form_submit_button("Analyze advertisement", type="primary", use_container_width=True)
