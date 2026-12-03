@@ -1,6 +1,10 @@
-# JobGuard AI
+# Fake Job Advertisement Detection
 
-University AI and Machine Learning group project. JobGuard screens English-language job advertisements using logistic regression and a multilayer perceptron trained from scratch in PyTorch. It is a research prototype, not a verification service.
+A machine learning-based application designed to identify potentially fraudulent job advertisements through natural language processing (NLP).
+
+The system compares two classification models: Logistic Regression and a Multilayer Perceptron (MLP) neural network trained from scratch using PyTorch. Both models use TF-IDF text representation to analyze job titles and descriptions.
+
+The application provides interactive fraud screening, model comparison and performance evaluation.
 
 ## Run the application
 
