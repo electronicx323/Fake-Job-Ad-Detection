@@ -66,12 +66,12 @@ screen, evaluation = st.tabs(["Screen an advertisement", "Model performance"])
 
 with screen:
     st.write("Enter an English-language job advertisement. Both trained models will assess the same text independently.")
-    with st.expander("Example inputs for the live demonstration", expanded=True):
+    with st.expander("Try an example", expanded=True):
         st.write("Choose one of 15 fictional advertisements or load a random example directly into the screening fields. These examples are for demonstration, not part of the evaluation dataset.")
         selected = st.selectbox(
             "Choose an example",
             options=list(range(len(EXAMPLES))),
-            format_func=lambda i: f"{EXAMPLES[i][0]} — {EXAMPLES[i][1]}",
+            format_func=lambda i: EXAMPLES[i][1],
             key="example_choice"
         )
         with st.container():
@@ -81,7 +81,7 @@ with screen:
             st.button("Load example", on_click=load_example, use_container_width=True)
         with random_column:
             st.button("Random example", on_click=random_example, use_container_width=True)
-        st.caption("Example categories describe the intended scenario, not verified labels or guaranteed model predictions.")
+        st.caption("Fictional examples do not have verified labels or guaranteed model predictions.")
 
     with st.form("screening_form"):
         title = st.text_input("Job title", placeholder="e.g. Marketing Assistant", max_chars=500, key="job_title")
