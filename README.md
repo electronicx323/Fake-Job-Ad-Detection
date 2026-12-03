@@ -6,7 +6,7 @@ The system compares Logistic Regression with a Multilayer Perceptron (MLP) neura
 
 ## Live Demo
 
-[Launch Fake Job Advertisement Detection](YOUR_STREAMLIT_URL)
+[Launch Fake Job Advertisement Detection](https://fake-job-ad-detection.streamlit.app/)
 
 ## Application Features
 
