@@ -126,7 +126,7 @@ with screen:
 
     st.divider()
     st.markdown("[View project source code on GitHub](https://github.com/electronicx323/Fake-Job-Ad-Detection)")
-    st.caption("Research prototype trained on historical advertisements. It does not check company identity, website authenticity or current scam reports. Never rely on this result alone; independently verify employers and avoid sharing money or sensitive information with unverified recruiters.")
+    st.caption("Research prototype trained on historical advertisements. It does not check company identity, website authenticity or current scam reports. Never rely on this result alone, independently verify employers and avoid sharing money or sensitive information with unverified recruiters.")
 
 with evaluation:
     st.subheader("Held-out test results")
